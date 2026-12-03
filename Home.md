@@ -7,7 +7,7 @@ FrontendCraft is a package of two agent skills. Install either skill by itself o
 
 - [Install](https://github.com/Slighting4275/frontendcraft/wiki/Install) has copy-and-paste prompts for Codex, Claude Code, and Antigravity, plus manual installation for Linux and Windows.
 - [Commands](https://github.com/Slighting4275/frontendcraft/wiki/Commands) has in-chat examples and shell commands for setup, browser audits, and web guidance lookups.
-- [Examples](https://github.com/Slighting4275/frontendcraft/wiki/Examples) has 36 project prompts covering real design work, audits, web features, and extension releases.
+- [Examples](https://github.com/Slighting4275/frontendcraft/wiki/Examples) has 37 project prompts covering real design work, audits, web features, and extension releases.
 
 ## Try a prompt
 
