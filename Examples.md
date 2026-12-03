@@ -142,6 +142,12 @@ These prompts show different ways to use the two skills. Replace example routes,
 
 > Use ChromeExtensions Publish to prepare the first release. Read the current manifest and packaged files. Draft the listing copy, permission justifications, privacy disclosures, and screenshot plan in `CHROMEWEBSTORE.md`. Verify the release ZIP and stop at the ready-for-review package.
 
+### Submit an approved extension for review
+
+> Use ChromeExtensions Publish to submit the approved ZIP at `<path>`, version `<version>`, for extension `<extension ID>` to the Chrome Web Store for review. I authorize the upload and review submission for this version. Verify the package, listing, and disclosures against `CHROMEWEBSTORE.md`. Select deferred publishing and confirm that automatic publication is disabled before submitting. If you cannot confirm that setting, stop before submission. After submitting, verify and report the exact dashboard status, item ID, and version. Leave publication to me.
+
+[Chrome Web Store submission and deferred publishing](https://developer.chrome.com/docs/webstore/publish)
+
 ### Prepare a response to a store review
 
 > Use ChromeExtensions Publish to review the rejection message I supply. Map each cited concern to the affected file or disclosure. Prepare the source and packaging changes where requested, update `CHROMEWEBSTORE.md`, and draft a concise response for me to approve.
