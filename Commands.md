@@ -19,6 +19,21 @@ Use the skill name and workflow in the prompt. Add the scope, expected deliverab
 
 For an unfamiliar client, ask it to read the full `SKILL.md` from the checkout and follow the workflow links.
 
+
+## GitHub Copilot and GitLab Duo
+
+When the agent has a checkout of this repository, use a file-based prompt to point it at the original skill. For another repository, make the complete skill folder available in its workspace and use the appropriate relative path.
+
+```text
+Read skills/FrontendCraft/SKILL.md and follow its Audit workflow. Review the changed pages and report confirmed findings with evidence.
+
+Read skills/ChromeExtensions/SKILL.md and follow its Build workflow. Review the extension’s manifest, side panel, and message passing against the linked references.
+```
+
+**GitHub Copilot.** For automatic project discovery, Copilot documents `.github/skills/`, `.agents/skills/`, and `.claude/skills/`. Copilot calls for lowercase identifiers. If you want automatic discovery, use complete copies in `frontendcraft` and `chrome-extensions` directories and set each copy’s `name` to match. In Copilot CLI, use `/skills list`, `/skills get frontendcraft`, and `/skills reload` to check the result. Once the adapted copy is listed, ask Copilot to use `/frontendcraft` or `/chrome-extensions`. Use the package verifier on the original folders before adapting the names. [GitHub Copilot skill setup](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills) · [Copilot CLI skill commands](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills)
+
+**GitLab Duo.** Supported project flows and local Duo clients can load project skills from `skills/` or `.agents/skills/`. Ask by name or relative path and use `/skills` to see what the current session loaded. Duo’s custom slash commands require its own opt-in metadata in the skill file. Project-skill availability varies by Duo surface and plan. [GitLab Duo agent skills](https://docs.gitlab.com/user/duo_agent_platform/customize/agent_skills/)
+
 ## Clone and verify
 
 Clone from either public host, then run the verifier from the clone. The verifier accepts an optional skill name when only one skill is installed.
