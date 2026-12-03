@@ -1,4 +1,4 @@
-[Home](https://github.com/Slighting4275/frontendcraft/wiki) · [Install](https://github.com/Slighting4275/frontendcraft/wiki/Install) · [FrontendCraft](https://github.com/Slighting4275/frontendcraft/wiki/FrontendCraft) · [ChromeExtensions](https://github.com/Slighting4275/frontendcraft/wiki/ChromeExtensions)
+[Home](https://github.com/Slighting4275/frontendcraft/wiki) · [Install](https://github.com/Slighting4275/frontendcraft/wiki/Install) · [FrontendCraft](https://github.com/Slighting4275/frontendcraft/wiki/FrontendCraft) · [ChromeExtensions](https://github.com/Slighting4275/frontendcraft/wiki/ChromeExtensions) · [Examples](https://github.com/Slighting4275/frontendcraft/wiki/Examples)
 
 ## Prompts to give an agent
 
